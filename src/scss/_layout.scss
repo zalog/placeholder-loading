@@ -8,10 +8,10 @@
     padding: $ph-gutter ($ph-gutter * 0.5) ($ph-gutter - $ph-spacer) ($ph-gutter * 0.5);
     margin-bottom: $ph-gutter;
     overflow: hidden;
-    direction: $ph-direction;
     background-color: $ph-bg;
     border: $ph-border;
     border-radius: $ph-border-radius;
+    direction: $ph-direction;
 
     &,
     *,
@@ -75,9 +75,7 @@
 @for $i from 1 through $ph-cols {
     @if $ph-cols-remove-odd and $i % 2 == 0 {
         @include ph-make-col($i, $ph-cols);
-    }
-
-    @else if not $ph-cols-remove-odd {
+    } @else if not $ph-cols-remove-odd {
         @include ph-make-col($i, $ph-cols);
     }
 }
