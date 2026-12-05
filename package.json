@@ -35,7 +35,7 @@
     "browser-sync": "^2.27.10",
     "cssnano": "^5.1.12",
     "postcss": "^8.4.14",
-    "sass": "^1.82.0",
+    "sass": "^1.108.2",
     "stylelint": "^14.9.1",
     "stylelint-config-recess-order": "^3.0.0",
     "stylelint-config-recommended-scss": "^6.0.0",
