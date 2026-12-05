@@ -33,7 +33,7 @@
   "devDependencies": {
     "autoprefixer": "^10.7.1",
     "browser-sync": "^2.27.10",
-    "cssnano": "^5.1.12",
+    "cssnano": "^10.0.1",
     "postcss": "^8.5.34",
     "sass": "^1.108.2",
     "stylelint": "^14.9.1",
