@@ -94,7 +94,6 @@ A simple html markup would be something like this:
 
 - [SASS](http://sass-lang.com/)
 - [Node.js](https://nodejs.org/)
-- [Gulp](https://gulpjs.com/)
 - [postcss](https://github.com/postcss/postcss)
 - [autoprefixer](https://github.com/postcss/autoprefixer)
 - [cssnano](https://github.com/ben-eb/cssnano)
