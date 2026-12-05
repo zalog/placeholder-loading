@@ -7,9 +7,10 @@ import { compile } from 'sass';
 
 const src = 'src';
 const dist = 'dist';
+const cssDir = `${dist}/css`;
 const scssFile = `${src}/scss/placeholder-loading.scss`;
-const cssFile = `${dist}/css/placeholder-loading.css`;
-const minCssFile = `${dist}/css/placeholder-loading.min.css`;
+const cssFile = `${cssDir}/placeholder-loading.css`;
+const minCssFile = `${cssDir}/placeholder-loading.min.css`;
 
 const pkg = JSON.parse(readFileSync('package.json', 'utf8'));
 const banner = [
@@ -39,7 +40,7 @@ const buildCss = async () => {
 const build = async () => {
     const start = Date.now();
 
-    mkdirSync(`${dist}/css`, { recursive: true });
+    mkdirSync(cssDir, { recursive: true });
     copyHtml();
     await buildCss();
 
