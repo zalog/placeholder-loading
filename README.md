@@ -88,13 +88,13 @@ A simple HTML markup looks like this:
     <div class="ph-col-12">
         <div class="ph-picture"></div>
         <div class="ph-row">
-            <div class="ph-col-6 big"></div>
-            <div class="ph-col-4 empty big"></div>
-            <div class="ph-col-2 big"></div>
+            <div class="ph-col-6 ph-big"></div>
+            <div class="ph-col-4 ph-empty ph-big"></div>
+            <div class="ph-col-2 ph-big"></div>
             <div class="ph-col-4"></div>
-            <div class="ph-col-8 empty"></div>
+            <div class="ph-col-8 ph-empty"></div>
             <div class="ph-col-6"></div>
-            <div class="ph-col-6 empty"></div>
+            <div class="ph-col-6 ph-empty"></div>
             <div class="ph-col-12"></div>
         </div>
     </div>
@@ -107,9 +107,11 @@ A simple HTML markup looks like this:
 
 - elements inside: `.ph-avatar` and `.ph-picture`
 
-- use `.big` for a bigger text line, or `.ph-row.big` to make every line in the row bigger
+- use `.ph-big` for a bigger text line, or `.ph-row.ph-big` to make every line in the row bigger
 
-- use `.empty` inside `.ph-row` for a blank space
+- use `.ph-empty` inside `.ph-row` for a blank space
+
+- the older names `.big` and `.empty` still work, but will be removed in version 2.0.0
 
 - use `.ph-center` to center content, see [Centered content](#centered-content)
 
@@ -124,14 +126,14 @@ Add `.ph-center` to `.ph-item` to center its columns, and to `.ph-row` to center
     </div>
     <div class="ph-col-12">
         <div class="ph-row ph-center">
-            <div class="ph-col-6 big"></div>
+            <div class="ph-col-6 ph-big"></div>
             <div class="ph-col-10"></div>
         </div>
     </div>
 </div>
 ```
 
-Two short text lines that fit next to each other stay on the same line. To keep them on separate lines, put empty columns on both sides of each one instead of using `.ph-center`, for example `.ph-col-4.empty`, `.ph-col-4`, `.ph-col-4.empty`.
+Two short text lines that fit next to each other stay on the same line. To keep them on separate lines, put empty columns on both sides of each one instead of using `.ph-center`, for example `.ph-col-4.ph-empty`, `.ph-col-4`, `.ph-col-4.ph-empty`.
 
 ### Inside a flex container
 

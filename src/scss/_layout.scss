@@ -60,11 +60,16 @@
         background-color: $ph-color;
     }
 
+    // TODO remove `.big` and `.empty`, the names without the `ph-` prefix,
+    // in version 2.0.0. This is a breaking change
+    .ph-big,
     .big,
+    &.ph-big div,
     &.big div {
         height: 20px;
     }
 
+    .ph-empty,
     .empty {
         background-color: rgba($ph-bg, 0);
     }
