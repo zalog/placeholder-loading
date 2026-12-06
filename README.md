@@ -109,6 +109,10 @@ A simple HTML markup looks like this:
 
 - use `.empty` inside `.ph-row` for a blank space
 
+### Inside a flex container
+
+The placeholder has no content of its own, so inside a flex container (`display: flex`) it can shrink until it looks missing. Give a width to `.ph-item`, or to the element that wraps it, for example `width: 100%`.
+
 ## Built With
 
 - [Sass](https://sass-lang.com/)
