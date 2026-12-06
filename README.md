@@ -111,6 +111,28 @@ A simple HTML markup looks like this:
 
 - use `.empty` inside `.ph-row` for a blank space
 
+- use `.ph-center` to center content, see [Centered content](#centered-content)
+
+### Centered content
+
+Add `.ph-center` to `.ph-item` to center its columns, and to `.ph-row` to center its text lines. This example has a centered avatar with two centered text lines below it:
+
+```html
+<div class="ph-item ph-center">
+    <div class="ph-col-2">
+        <div class="ph-avatar"></div>
+    </div>
+    <div class="ph-col-12">
+        <div class="ph-row ph-center">
+            <div class="ph-col-6 big"></div>
+            <div class="ph-col-10"></div>
+        </div>
+    </div>
+</div>
+```
+
+Two short text lines that fit next to each other stay on the same line. To keep them on separate lines, put empty columns on both sides of each one instead of using `.ph-center`, for example `.ph-col-4.empty`, `.ph-col-4`, `.ph-col-4.empty`.
+
 ### Inside a flex container
 
 The placeholder has no content of its own, so inside a flex container (`display: flex`) it can shrink until it looks missing. Give a width to `.ph-item`, or to the element that wraps it, for example `width: 100%`.

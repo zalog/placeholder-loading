@@ -70,6 +70,10 @@
     }
 }
 
+.ph-center {
+    justify-content: center;
+}
+
 @mixin ph-make-col($size, $columns) {
     .ph-col-#{$size} {
         flex: 0 0 math.percentage(math.div($size, $columns));
