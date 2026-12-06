@@ -1,6 +1,6 @@
 {
   "name": "placeholder-loading",
-  "version": "0.7.1",
+  "version": "1.0.0",
   "description": "Simple and flexible, css only, content placeholder loading animation.",
   "scripts": {
     "start": "node scripts/build.mjs --watch",
