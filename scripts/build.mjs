@@ -1,6 +1,5 @@
 import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, watch, writeFileSync } from 'node:fs';
 import autoprefixer from 'autoprefixer';
-import browserSync from 'browser-sync';
 import cssnano from 'cssnano';
 import postcss from 'postcss';
 import { compile } from 'sass';
@@ -58,11 +57,5 @@ if (process.argv.includes('--watch')) {
         timer = setTimeout(() => build().catch((error) => console.error(error.message)), 100);
     });
 
-    browserSync.create().init({
-        server: dist,
-        files: `${dist}/**/*`,
-        notify: false,
-        ghostMode: false,
-        open: false,
-    });
+    console.log(`Watching ${src} for changes, open ${dist}/index.html in a browser`);
 }

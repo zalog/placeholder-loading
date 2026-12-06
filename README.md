@@ -97,7 +97,6 @@ A simple html markup would be something like this:
 - [postcss](https://github.com/postcss/postcss)
 - [autoprefixer](https://github.com/postcss/autoprefixer)
 - [cssnano](https://github.com/ben-eb/cssnano)
-- [browser-sync](https://www.browsersync.io/)
 - [Visual Studio Code](https://code.visualstudio.com/)
 
 ## Contributing
