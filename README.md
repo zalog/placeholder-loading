@@ -11,15 +11,15 @@ Take a look at this examples, but keep in mind that it's flexible enough to play
 You can change the order, add avatar or image, change text bar sizes, etc.
 
 <p align="center">
-    <img src="docs/imgs/placeholder-loading-demo-1.gif">
+    <img src="docs/imgs/placeholder-loading-demo-1.gif" alt="Placeholder with a picture and text lines">
 </p>
 
 <p align="center">
-    <img src="docs/imgs/placeholder-loading-demo-2.gif">
+    <img src="docs/imgs/placeholder-loading-demo-2.gif" alt="Two placeholder cards, each with a picture, text lines and an avatar">
 </p>
 
 <p align="center">
-    <img src="docs/imgs/placeholder-loading-demo-3.gif">
+    <img src="docs/imgs/placeholder-loading-demo-3.gif" alt="Placeholder with a picture, an avatar next to text lines, and more text lines">
 </p>
 
 ## Installing
