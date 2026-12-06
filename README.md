@@ -101,11 +101,13 @@ A simple html markup would be something like this:
 </div>
 ```
 
-- grid classes: `.ph-col-2`, `.ph-col-4`, `.ph-col-6`, `.ph-col-8`, `.ph-col-10`, `.ph-col-12`
+- grid classes: `.ph-col-2`, `.ph-col-4`, `.ph-col-6`, `.ph-col-8`, `.ph-col-10`, `.ph-col-12`; set `$ph-cols-remove-odd: false` to get the odd ones too (`.ph-col-1`, `.ph-col-3`, etc.)
 
 - elements inside: `.ph-avatar` and `.ph-picture`
 
-- use `.big` for bigger text line
+- use `.big` for a bigger text line, or `.ph-row.big` to make every line in the row bigger
+
+- use `.empty` inside `.ph-row` for a blank space
 
 ## Built With
 
