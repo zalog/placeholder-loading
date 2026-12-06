@@ -1,40 +1,59 @@
 # Placeholder loading
 
-Simple and flexible, css only, content placeholder loading animation.
+Simple and flexible, CSS-only, content placeholder loading animation.
 
 ## Demo
 
-<https://zalog.github.io/placeholder-loading/>
+<https://zalog.ro/placeholder-loading/>
 
-Take a look at this examples, but keep in mind that it's flexible enough to play with elements as you need.
+Take a look at these examples, but keep in mind that it's flexible enough to play with elements as you need.
 
-You can change the order, add avatar or image, change text bar sizes, etc.
+You can change the order, add an avatar or an image, change text bar sizes, etc.
 
 <p align="center">
-    <img src="docs/imgs/placeholder-loading-demo-1.gif">
+    <img src="docs/imgs/placeholder-loading-demo-1.gif" alt="Placeholder with a picture and text lines">
 </p>
 
 <p align="center">
-    <img src="docs/imgs/placeholder-loading-demo-2.gif">
+    <img src="docs/imgs/placeholder-loading-demo-2.gif" alt="Two placeholder cards, each with a picture, text lines and an avatar">
 </p>
 
 <p align="center">
-    <img src="docs/imgs/placeholder-loading-demo-3.gif">
+    <img src="docs/imgs/placeholder-loading-demo-3.gif" alt="Placeholder with a picture, an avatar next to text lines, and more text lines">
 </p>
 
 ## Installing
 
 ### Via npm
 
-- `npm install placeholder-loading --save`
-- `@import "~/node_modules/placeholder-loading/src/scss/placeholder-loading";` - please modify the path accordingly
-- change sass variables if you need so:
+```sh
+npm install placeholder-loading
+```
+
+With Sass:
+
+```scss
+@use "placeholder-loading/src/scss/placeholder-loading";
+```
+
+If your Sass setup does not look in `node_modules`, adjust the path.
+
+To change the variables, pass them with `with()`:
+
+```scss
+@use "placeholder-loading/src/scss/placeholder-loading" with (
+    $ph-bg: #222,
+    $ph-color: #555
+);
+```
+
+Available variables and their defaults:
 
 ```scss
 $ph-direction:            ltr !default;
 $ph-bg:                   #fff !default;
 $ph-color:                #ced4da !default;
-$ph-border:               1px solid darken($ph-bg, 10%) !default;
+$ph-border:               1px solid color.scale($ph-bg, $lightness: -10%) !default;
 $ph-border-radius:        2px !default;
 
 $ph-cols:                 12 !default;
@@ -46,6 +65,8 @@ $ph-avatar-border-radius: 50% !default;
 
 $ph-animation-duration:   0.8s !default;
 ```
+
+Without Sass, use the built file `placeholder-loading/dist/css/placeholder-loading.min.css`.
 
 ### Via cdn
 
@@ -60,7 +81,7 @@ $ph-animation-duration:   0.8s !default;
 
 ## Usage
 
-A simple html markup would be something like this:
+A simple HTML markup looks like this:
 
 ```html
 <div class="ph-item">
@@ -80,35 +101,47 @@ A simple html markup would be something like this:
 </div>
 ```
 
-- grid classes: `.ph-col-2`, `.ph-col-4`, `.ph-col-6`, `.ph-col-8`, `.ph-col-10`, `.ph-col-12`
+- grid classes: `.ph-col-2`, `.ph-col-4`, `.ph-col-6`, `.ph-col-8`, `.ph-col-10`, `.ph-col-12`; set `$ph-cols-remove-odd: false` to get the odd ones too (`.ph-col-1`, `.ph-col-3`, etc.)
 
 - elements inside: `.ph-avatar` and `.ph-picture`
 
-- use `.big` for bigger text line
+- use `.big` for a bigger text line, or `.ph-row.big` to make every line in the row bigger
+
+- use `.empty` inside `.ph-row` for a blank space
 
 ## Built With
 
-- [SASS](http://sass-lang.com/)
+- [Sass](https://sass-lang.com/)
 - [Node.js](https://nodejs.org/)
 - [postcss](https://github.com/postcss/postcss)
 - [autoprefixer](https://github.com/postcss/autoprefixer)
-- [cssnano](https://github.com/ben-eb/cssnano)
-- [Visual Studio Code](https://code.visualstudio.com/)
+- [cssnano](https://github.com/cssnano/cssnano)
+
+## Development
+
+```sh
+npm install
+npm start       # builds dist, then rebuilds it when src changes; open dist/index.html
+npm run build   # builds dist once
+npm run lint    # lints the SCSS files
+```
 
 ## Contributing
 
-Please read Angular's [CONTRIBUTING.md](https://github.com/angular/angular/blob/master/CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests to us.
+Issues and pull requests are welcome. Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/).
+
+Before opening a pull request, run `npm run lint` and `npm run build`. Do not commit the `dist` folder, it is built on release.
 
 ## Versioning
 
-We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/zalog/placeholder-loading/tags).
+We use [SemVer](https://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/zalog/placeholder-loading/tags).
 
 ## Authors
 
-- **Catalin Zalog** - *Initial work* - [zalog.ro](http://zalog.ro/)
+- **Catalin Zalog** - *Initial work* - [zalog.ro](https://zalog.ro/)
 
 See also the list of [contributors](https://github.com/zalog/placeholder-loading/contributors) who participated in this project.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
