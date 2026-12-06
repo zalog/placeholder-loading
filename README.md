@@ -116,7 +116,6 @@ A simple HTML markup looks like this:
 - [postcss](https://github.com/postcss/postcss)
 - [autoprefixer](https://github.com/postcss/autoprefixer)
 - [cssnano](https://github.com/cssnano/cssnano)
-- [Visual Studio Code](https://code.visualstudio.com/)
 
 ## Development
 
