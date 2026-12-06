@@ -57,7 +57,7 @@ $ph-border:               1px solid color.scale($ph-bg, $lightness: -10%) !defau
 $ph-border-radius:        2px !default;
 
 $ph-cols:                 12 !default;
-$ph-cols-remove-odd:      true !default;
+$ph-cols-remove-odd:      false !default;
 $ph-gutter:               30px !default;
 $ph-spacer:               15px !default;
 
@@ -101,7 +101,9 @@ A simple HTML markup looks like this:
 </div>
 ```
 
-- grid classes: `.ph-col-2`, `.ph-col-4`, `.ph-col-6`, `.ph-col-8`, `.ph-col-10`, `.ph-col-12`; set `$ph-cols-remove-odd: false` to get the odd ones too (`.ph-col-1`, `.ph-col-3`, etc.)
+- grid classes: `.ph-col-1` to `.ph-col-12`
+
+- set `$ph-cols-remove-odd: true` to keep only the even grid classes (`.ph-col-2`, `.ph-col-4`, etc.) and get a smaller CSS file
 
 - elements inside: `.ph-avatar` and `.ph-picture`
 
