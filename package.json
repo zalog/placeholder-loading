@@ -31,15 +31,13 @@
   },
   "homepage": "https://github.com/zalog/placeholder-loading#readme",
   "devDependencies": {
-    "autoprefixer": "^10.4.7",
-    "browser-sync": "^2.27.10",
-    "cssnano": "^5.1.12",
-    "postcss": "^8.4.14",
-    "sass": "^1.82.0",
-    "stylelint": "^14.9.1",
-    "stylelint-config-recess-order": "^3.0.0",
-    "stylelint-config-recommended-scss": "^6.0.0",
-    "stylelint-config-standard": "^26.0.0",
-    "stylelint-scss": "^4.2.0"
+    "autoprefixer": "^10.7.1",
+    "browser-sync": "^3.0.4",
+    "cssnano": "^10.0.1",
+    "postcss": "^8.5.34",
+    "sass": "^1.108.2",
+    "stylelint": "^18.2.0",
+    "stylelint-config-recess-order": "^7.10.2",
+    "stylelint-config-standard-scss": "^18.0.0"
   }
 }
