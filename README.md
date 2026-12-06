@@ -26,15 +26,34 @@ You can change the order, add avatar or image, change text bar sizes, etc.
 
 ### Via npm
 
-- `npm install placeholder-loading --save`
-- `@import "~/node_modules/placeholder-loading/src/scss/placeholder-loading";` - please modify the path accordingly
-- change sass variables if you need so:
+```sh
+npm install placeholder-loading
+```
+
+With Sass:
+
+```scss
+@use "placeholder-loading/src/scss/placeholder-loading";
+```
+
+If your Sass setup does not look in `node_modules`, adjust the path.
+
+To change the variables, pass them with `with()`:
+
+```scss
+@use "placeholder-loading/src/scss/placeholder-loading" with (
+    $ph-bg: #222,
+    $ph-color: #555
+);
+```
+
+Available variables and their defaults:
 
 ```scss
 $ph-direction:            ltr !default;
 $ph-bg:                   #fff !default;
 $ph-color:                #ced4da !default;
-$ph-border:               1px solid darken($ph-bg, 10%) !default;
+$ph-border:               1px solid color.scale($ph-bg, $lightness: -10%) !default;
 $ph-border-radius:        2px !default;
 
 $ph-cols:                 12 !default;
@@ -46,6 +65,8 @@ $ph-avatar-border-radius: 50% !default;
 
 $ph-animation-duration:   0.8s !default;
 ```
+
+Without Sass, use the built file `placeholder-loading/dist/css/placeholder-loading.min.css`.
 
 ### Via cdn
 
