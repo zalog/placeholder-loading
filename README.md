@@ -113,6 +113,10 @@ A simple HTML markup looks like this:
 
 The placeholder has no content of its own, so inside a flex container (`display: flex`) it can shrink until it looks missing. Give a width to `.ph-item`, or to the element that wraps it, for example `width: 100%`.
 
+### Reduced motion
+
+The animation is turned off for users who ask their system for reduced motion (`prefers-reduced-motion: reduce`). The placeholder stays visible, without the moving light.
+
 ## Built With
 
 - [Sass](https://sass-lang.com/)
