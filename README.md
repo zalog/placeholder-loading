@@ -1,14 +1,14 @@
 # Placeholder loading
 
-Simple and flexible, css only, content placeholder loading animation.
+Simple and flexible, CSS-only, content placeholder loading animation.
 
 ## Demo
 
-<https://zalog.github.io/placeholder-loading/>
+<https://zalog.ro/placeholder-loading/>
 
-Take a look at this examples, but keep in mind that it's flexible enough to play with elements as you need.
+Take a look at these examples, but keep in mind that it's flexible enough to play with elements as you need.
 
-You can change the order, add avatar or image, change text bar sizes, etc.
+You can change the order, add an avatar or an image, change text bar sizes, etc.
 
 <p align="center">
     <img src="docs/imgs/placeholder-loading-demo-1.gif" alt="Placeholder with a picture and text lines">
@@ -81,7 +81,7 @@ Without Sass, use the built file `placeholder-loading/dist/css/placeholder-loadi
 
 ## Usage
 
-A simple html markup would be something like this:
+A simple HTML markup looks like this:
 
 ```html
 <div class="ph-item">
@@ -111,11 +111,11 @@ A simple html markup would be something like this:
 
 ## Built With
 
-- [SASS](http://sass-lang.com/)
+- [Sass](https://sass-lang.com/)
 - [Node.js](https://nodejs.org/)
 - [postcss](https://github.com/postcss/postcss)
 - [autoprefixer](https://github.com/postcss/autoprefixer)
-- [cssnano](https://github.com/ben-eb/cssnano)
+- [cssnano](https://github.com/cssnano/cssnano)
 - [Visual Studio Code](https://code.visualstudio.com/)
 
 ## Contributing
@@ -124,14 +124,14 @@ Please read Angular's [CONTRIBUTING.md](https://github.com/angular/angular/blob/
 
 ## Versioning
 
-We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/zalog/placeholder-loading/tags).
+We use [SemVer](https://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/zalog/placeholder-loading/tags).
 
 ## Authors
 
-- **Catalin Zalog** - *Initial work* - [zalog.ro](http://zalog.ro/)
+- **Catalin Zalog** - *Initial work* - [zalog.ro](https://zalog.ro/)
 
 See also the list of [contributors](https://github.com/zalog/placeholder-loading/contributors) who participated in this project.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
