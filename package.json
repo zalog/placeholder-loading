@@ -32,7 +32,6 @@
   "homepage": "https://github.com/zalog/placeholder-loading#readme",
   "devDependencies": {
     "autoprefixer": "^10.7.1",
-    "browser-sync": "^3.0.4",
     "cssnano": "^10.0.1",
     "postcss": "^8.5.34",
     "sass": "^1.108.2",
