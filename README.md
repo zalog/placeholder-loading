@@ -118,9 +118,20 @@ A simple HTML markup looks like this:
 - [cssnano](https://github.com/cssnano/cssnano)
 - [Visual Studio Code](https://code.visualstudio.com/)
 
+## Development
+
+```sh
+npm install
+npm start       # builds dist, then rebuilds it when src changes; open dist/index.html
+npm run build   # builds dist once
+npm run lint    # lints the SCSS files
+```
+
 ## Contributing
 
-Please read Angular's [CONTRIBUTING.md](https://github.com/angular/angular/blob/master/CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests to us.
+Issues and pull requests are welcome. Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/).
+
+Before opening a pull request, run `npm run lint` and `npm run build`. Do not commit the `dist` folder, it is built on release.
 
 ## Versioning
 
