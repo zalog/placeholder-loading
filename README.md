@@ -47,10 +47,6 @@ $ph-avatar-border-radius: 50% !default;
 $ph-animation-duration:   0.8s !default;
 ```
 
-### Via bower
-
-Just replace npm with bower: `bower install placeholder-loading --save`
-
 ### Via cdn
 
 - <https://unpkg.com/placeholder-loading/dist/css/placeholder-loading.min.css>

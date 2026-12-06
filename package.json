@@ -38,5 +38,11 @@
     "stylelint": "^18.2.0",
     "stylelint-config-recess-order": "^7.10.2",
     "stylelint-config-standard-scss": "^18.0.0"
-  }
+  },
+  "files": [
+    "dist/css",
+    "src/scss"
+  ],
+  "style": "dist/css/placeholder-loading.css",
+  "sass": "src/scss/placeholder-loading.scss"
 }
