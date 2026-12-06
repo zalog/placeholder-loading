@@ -7,7 +7,7 @@ $ph-border:               1px solid color.scale($ph-bg, $lightness: -10%) !defau
 $ph-border-radius:        2px !default;
 
 $ph-cols:                 12 !default;
-$ph-cols-remove-odd:      true !default;
+$ph-cols-remove-odd:      false !default;
 $ph-gutter:               30px !default;
 $ph-spacer:               15px !default;
 
